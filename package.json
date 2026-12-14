@@ -1,0 +1,1 @@
+{"name":"student-app","version":"1.0.0","scripts":{"start":"node app.js","build":"node --check app.js"},"dependencies":{"express":"^4.21.2","mongoose":"^8.9.0"}}
